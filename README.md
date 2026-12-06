@@ -14,6 +14,14 @@ for on each merchant's own checkout page.
 
 Live demo: <https://hackathon.sparkyidea.com>
 
+## Architecture
+
+<p align="center">
+  <img src="docs/img/architecture.png" alt="Studio architecture" width="820">
+</p>
+
+A fast editor model turns each spoken sentence into scene edits; broad briefs go to a designer model. The server checks the edits, and the client applies them in order using catalog models and generated wall art.
+
 ## What it does
 
 - **Talk to the room.** Live speech-to-text feeds a fast editor that moves, adds,
